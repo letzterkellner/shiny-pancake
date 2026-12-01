@@ -12,39 +12,43 @@
 
     <main class="container">
 
-        <button id="door" class="door" aria-label="Türchen 1 öffnen">
-            <span id="number">1</span>
-            <img id="album" src="images/albumcover.jpg" alt="Albumcover Several Shades of Why">
-        </button>
-
-        <div id="intro">
-            <p>Frohen ersten Advent, drücke auf das Kästchen um das Geheimnis zu lüften.</p>
+        <!-- Text bei geschlossenem Türchen -->
+        <div id="intro" class="door-text">
+            <h1>Was wird es wohl heute sein?</h1>
+            <p>Drücke auf das Kästchen, um das Geheimnis zu lüften.</p>
         </div>
 
+        <!-- Text bei geöffnetem Türchen -->
+        <div id="open-intro" class="door-text" hidden>
+            <h1>Several Shades of Why (2011)</h1>
+            <p>
+                Kurz vor einer Abgabe braucht man Unterstützung von seinen Lieblingsartists.
+                J Mascis und ich wünschen dir einen schönen 1. Dezember.
+            </p>
+        </div>
+
+        <!-- Das Türchen -->
+        <button id="door" class="door" aria-label="Türchen 1 öffnen">
+            <span id="number">1</span>
+            <img id="album" src="IMG_3214.jpg" alt="Several Shades of Why">
+        </button>
+
+        <!-- Zusätzlicher Inhalt nach dem Öffnen -->
         <div id="message" hidden>
-            <h1>Several Shades of Why</h1>
 
-            <p>Kurz vor einer Abgabe braucht man Unterstützung von seinen Lieblingsartists.</p>
-
-            <p>J Mascis und ich wünschen dir einen schönen 1. Dezember.</p>
-
-            <h2>Über die Platte:</h2>
+            <h2>Über die Platte</h2>
 
             <p>
                 Eine melancholische, akustische Indie-Folk-Platte mit einer sehr eigenen Mischung aus Slacker-Ästhetik, Lo-Fi-Wärme und unterschwelliger emotionaler Intensität.
+           <br> 
+                Was ich an der Platte besonders schön finde, ist dieser Widerspruch: Sie ist klanglich sehr sanft und reduziert, hat aber emotional etwas ziemlich Schweres.   <br> Die Songs wirken oft, als würden sie sich selbst nicht ganz ernst nehmen wollen, und gerade dadurch entsteht eine gewisse Verletzlichkeit.
+               <br> (Achtung: Dieser Inhalt wurde mithilfe von KI erstellt)
             </p>
 
-            <p>
-                Was ich an der Platte besonders schön finde, ist dieser Widerspruch: Sie ist klanglich sehr sanft und reduziert, hat aber emotional etwas ziemlich Schweres. Die Songs wirken oft, als würden sie sich selbst nicht ganz ernst nehmen wollen, und gerade dadurch entsteht eine gewisse Verletzlichkeit.
-            </p>
 
-            <p class="note">(Achtung: Dieser Inhalt wurde mithilfe von KI erstellt)</p>
+
         </div>
 
     </main>
 
     <script src="script.js"></script>
-
-</body>
-</html>
-
