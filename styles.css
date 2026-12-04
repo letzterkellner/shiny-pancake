@@ -65,8 +65,6 @@ body {
     box-shadow: none;
     appearance: none;
     -webkit-appearance: none;
-
-    background: #0047FF !important;
     background-color: #0047FF !important;
     cursor: pointer;
 }
