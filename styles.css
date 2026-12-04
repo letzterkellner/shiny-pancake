@@ -51,22 +51,10 @@ body {
 
 /* Das Türchen */
 /* Das Türchen */
-.door {
-    display: block;
-    width: min(85vw, 380px);
-    aspect-ratio: 1 / 1;
-    margin: 0 auto;
-    padding: 0;
-    position: relative;
-    overflow: hidden;
-
-    border: none;
-    outline: none;
-    box-shadow: none;
-    appearance: none;
-    -webkit-appearance: none;
-    background-color: #0047FF !important;
-    cursor: pointer;
+button#door.door {
+    background: blue !important;
+    background-color: blue !important;
+    background-image: none !important;
 }
 /* Die Zahl im geschlossenen Türchen */
 .door span {
