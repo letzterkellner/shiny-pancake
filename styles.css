@@ -68,7 +68,7 @@ body {
     appearance: none;
     -webkit-appearance: none;
 
-    background-color: #452116 !important;
+    background-color: #452116;
     cursor: pointer;
 }
 /* Die Zahl im geschlossenen Türchen */
