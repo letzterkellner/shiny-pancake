@@ -68,7 +68,7 @@ body {
     appearance: none;
     -webkit-appearance: none;
 
-    background-color: #452116;
+    background-color: #000000;
     cursor: pointer;
 }
 /* Die Zahl im geschlossenen Türchen */
@@ -79,7 +79,7 @@ body {
     width: 100%;
     height: 100%;
     font-size: 26px;
-    color: black;
+    color: white;
     font-weight: normal;
 }
 
